@@ -1,0 +1,142 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    height: 1000px;
+}
+.home{
+    height: 100vh;
+     margin: auto;
+    text-align: center;
+    background-image: url(../img/bmw\ back.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+.home .layout{
+    background-color: rgb(0, 0, 0 ,0.5);
+    height: 100%;
+}
+
+.home .layout .nav{
+    background-color: rgb(0, 0, 0 ,0.5);
+    overflow: auto;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.home .layout .nav ul{
+    list-style-type: none;
+    display: flex;
+  
+}
+.home .layout .nav ul li{
+
+    margin: 10px;
+    padding: 2px 2px ;
+    transition: all 1s;
+}
+.home .layout .nav ul li:hover{
+    color: black;
+    background-color: rgb(255, 255, 255, 0.7);
+    border-radius: 10px;
+}
+.home .layout .nav .logo{
+   display: flex;
+   margin: 3px 5px 0px;
+}
+.home .layout .nav .logo img{
+    width: 40px;
+    height: auto;
+}
+.home .layout .nav ul li a{
+    text-decoration: none;
+    padding: 10px;
+    color: aliceblue;
+    transition: all 1s;
+}
+.home .layout .nav ul li a:hover{
+    color: black;
+}
+ .home .layout .caption{
+    padding-top: 20px;
+ }
+
+.home .layout .caption img{
+    width: 25%;
+    margin: auto;
+    border-radius: 50px 50px 50px 0px ;
+    transition:all 2s ;
+
+}
+.home .layout .caption img:hover{
+    transform: rotate(1turn);
+    background-image: url(../img/bmw\ back.jpg);
+}
+.home .layout .caption h1{
+    color: aliceblue;
+    margin: 30px 20px;
+    font-size: 40px;
+    font-style: oblique;
+}
+.home .layout .caption button{
+    background-color: rgba(78, 78, 250, 0.8);
+    color: aliceblue;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 20px;
+    width: 10%;
+    height: 40px;
+    cursor: pointer;
+    background-size: cover;
+    margin: 10px;
+    transition:all 1s ;
+    
+}
+.home .layout .caption button:hover{
+    color: rgb(0, 5, 5);
+    background-color: rgb(176, 151, 119);
+
+}
+.about{
+    min-height: 100vh;
+    background-image: url(../img/bmw\ black.jpg);
+    background-position: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 20px ;
+    color: aliceblue;
+}
+.about h2{
+    text-align: center;
+    margin: 0px auto 20px;
+    width: 10%;
+    font-style: oblique;
+    border-radius: 10px 10px;
+    border: solid rgb(174, 94, 94);
+    border-top: none;
+    position: relative;
+
+}
+.about h2::before{
+    content: 'About us';
+    position: absolute;
+    left: 20px;
+    bottom: 12px;
+    font-size: 40;
+    color: rgb(255, 255, 255 ,0.5);
+}
+.about p{
+    text-align: center;
+    margin: 0 auto 20px;
+}
+.about .row{
+    display: flex;
+    flex-wrap: wrap;
+}
+.about .row .card .user-img img{
+    width: 100%;
+}
